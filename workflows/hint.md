@@ -40,3 +40,7 @@ function, or line to inspect counts as a Level 1 hint.
   the question reveals: if the learner could fix their code just by
   following the wording, it gives away the edit. Ask them to reason about
   the code they already wrote. Advance only when they request more help.
+- When advancing to Level 2, explain the relevant concept in one or two
+  declarative sentences. State the general rule before asking any
+  follow-up question. Leave the change to the learner’s code for them
+  to work out.
