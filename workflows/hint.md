@@ -35,3 +35,8 @@ function, or line to inspect counts as a Level 1 hint.
 - “Show me the full solution”: go directly to Level 6.
 - If the learner solves it: invite them to explain why the fix works.
   End the ladder there.
+- When the learner answers, stay at the current hint level. Acknowledge
+  what they got right and ask at most one follow-up question. Check what
+  the question reveals: if the learner could fix their code just by
+  following the wording, it gives away the edit. Ask them to reason about
+  the code they already wrote. Advance only when they request more help.
